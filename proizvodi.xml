@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<laptopi>
+
+    <laptop>
+        <proizvodac>Dell</proizvodac>
+        <model>Inspiron 15</model>
+        <cijena>799.99€</cijena>
+        <zaliha>12</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>HP</proizvodac>
+        <model>Pavilion 14</model>
+        <cijena>699.99€</cijena>
+        <zaliha>8</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Lenovo</proizvodac>
+        <model>IdeaPad 5</model>
+        <cijena>849.99€</cijena>
+        <zaliha>15</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Asus</proizvodac>
+        <model>Vivobook 16</model>
+        <cijena>749.99€</cijena>
+        <zaliha>10</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Acer</proizvodac>
+        <model>Aspire 5</model>
+        <cijena>649.99€</cijena>
+        <zaliha>20</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Apple</proizvodac>
+        <model>MacBook Air M3</model>
+        <cijena>1299.99€</cijena>
+        <zaliha>6</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>MSI</proizvodac>
+        <model>Katana 15</model>
+        <cijena>1199.99€</cijena>
+        <zaliha>9</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Gigabyte</proizvodac>
+        <model>G5 KF</model>
+        <cijena>999.99€</cijena>
+        <zaliha>7</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Samsung</proizvodac>
+        <model>Galaxy Book4</model>
+        <cijena>1099.99€</cijena>
+        <zaliha>11</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Huawei</proizvodac>
+        <model>MateBook D16</model>
+        <cijena>899.99€</cijena>
+        <zaliha>5</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Razer</proizvodac>
+        <model>Blade 14</model>
+        <cijena>1899.99€</cijena>
+        <zaliha>3</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>LG</proizvodac>
+        <model>Gram 16</model>
+        <cijena>1399.99€</cijena>
+        <zaliha>4</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Microsoft</proizvodac>
+        <model>Surface Laptop 7</model>
+        <cijena>1499.99€</cijena>
+        <zaliha>8</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Alienware</proizvodac>
+        <model>M16 R2</model>
+        <cijena>2099.99€</cijena>
+        <zaliha>2</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Framework</proizvodac>
+        <model>Laptop 13</model>
+        <cijena>1199.99€</cijena>
+        <zaliha>6</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Toshiba</proizvodac>
+        <model>Satellite Pro</model>
+        <cijena>799.99€</cijena>
+        <zaliha>13</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Fujitsu</proizvodac>
+        <model>Lifebook U7412</model>
+        <cijena>999.99€</cijena>
+        <zaliha>7</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Vaio</proizvodac>
+        <model>SX14</model>
+        <cijena>1599.99€</cijena>
+        <zaliha>4</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Chuwi</proizvodac>
+        <model>CoreBook X</model>
+        <cijena>549.99€</cijena>
+        <zaliha>18</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Honor</proizvodac>
+        <model>MagicBook X16</model>
+        <cijena>699.99€</cijena>
+        <zaliha>14</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Dell</proizvodac>
+        <model>XPS 13</model>
+        <cijena>1499.99€</cijena>
+        <zaliha>7</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>HP</proizvodac>
+        <model>EliteBook 840</model>
+        <cijena>1299.99€</cijena>
+        <zaliha>9</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Lenovo</proizvodac>
+        <model>ThinkPad T14</model>
+        <cijena>1399.99€</cijena>
+        <zaliha>10</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Asus</proizvodac>
+        <model>ROG Zephyrus G14</model>
+        <cijena>1799.99€</cijena>
+        <zaliha>5</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Acer</proizvodac>
+        <model>Nitro 5</model>
+        <cijena>999.99€</cijena>
+        <zaliha>11</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>MSI</proizvodac>
+        <model>Stealth 16</model>
+        <cijena>1999.99€</cijena>
+        <zaliha>3</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Samsung</proizvodac>
+        <model>Galaxy Book Pro</model>
+        <cijena>1249.99€</cijena>
+        <zaliha>8</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Huawei</proizvodac>
+        <model>MateBook X Pro</model>
+        <cijena>1499.99€</cijena>
+        <zaliha>4</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>LG</proizvodac>
+        <model>Gram 17</model>
+        <cijena>1599.99€</cijena>
+        <zaliha>5</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Apple</proizvodac>
+        <model>MacBook Pro 14</model>
+        <cijena>2199.99€</cijena>
+        <zaliha>6</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Dell</proizvodac>
+        <model>Latitude 7440</model>
+        <cijena>1699.99€</cijena>
+        <zaliha>7</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>HP</proizvodac>
+        <model>ProBook 450</model>
+        <cijena>899.99€</cijena>
+        <zaliha>16</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Lenovo</proizvodac>
+        <model>Yoga 7</model>
+        <cijena>1199.99€</cijena>
+        <zaliha>9</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Asus</proizvodac>
+        <model>TUF Gaming A15</model>
+        <cijena>1099.99€</cijena>
+        <zaliha>12</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Acer</proizvodac>
+        <model>Swift Go 14</model>
+        <cijena>899.99€</cijena>
+        <zaliha>10</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>MSI</proizvodac>
+        <model>Prestige 14</model>
+        <cijena>1299.99€</cijena>
+        <zaliha>5</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Gigabyte</proizvodac>
+        <model>Aero 16</model>
+        <cijena>2299.99€</cijena>
+        <zaliha>2</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Samsung</proizvodac>
+        <model>Galaxy Book Flex</model>
+        <cijena>1349.99€</cijena>
+        <zaliha>4</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Huawei</proizvodac>
+        <model>MateBook 14</model>
+        <cijena>999.99€</cijena>
+        <zaliha>7</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Microsoft</proizvodac>
+        <model>Surface Laptop Go 3</model>
+        <cijena>899.99€</cijena>
+        <zaliha>11</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Alienware</proizvodac>
+        <model>X16</model>
+        <cijena>2499.99€</cijena>
+        <zaliha>2</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Framework</proizvodac>
+        <model>Laptop 16</model>
+        <cijena>1799.99€</cijena>
+        <zaliha>3</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Toshiba</proizvodac>
+        <model>Dynabook Tecra</model>
+        <cijena>1099.99€</cijena>
+        <zaliha>6</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Fujitsu</proizvodac>
+        <model>Lifebook U9312</model>
+        <cijena>1499.99€</cijena>
+        <zaliha>4</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Vaio</proizvodac>
+        <model>FE14</model>
+        <cijena>899.99€</cijena>
+        <zaliha>8</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Chuwi</proizvodac>
+        <model>HeroBook Pro</model>
+        <cijena>399.99€</cijena>
+        <zaliha>22</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Honor</proizvodac>
+        <model>MagicBook Pro 16</model>
+        <cijena>1199.99€</cijena>
+        <zaliha>7</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Dell</proizvodac>
+        <model>Precision 3581</model>
+        <cijena>1899.99€</cijena>
+        <zaliha>3</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>HP</proizvodac>
+        <model>ZBook Firefly</model>
+        <cijena>1799.99€</cijena>
+        <zaliha>4</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Lenovo</proizvodac>
+        <model>Legion Pro 5</model>
+        <cijena>1699.99€</cijena>
+        <zaliha>5</zaliha>
+    </laptop>
+
+    <laptop>
+        <proizvodac>Asus</proizvodac>
+        <model>ZenBook 14 OLED</model>
+        <cijena>1299.99€</cijena>
+        <zaliha>9</zaliha>
+    </laptop>
+
+</laptopi>
